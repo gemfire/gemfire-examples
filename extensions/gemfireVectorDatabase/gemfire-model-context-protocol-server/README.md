@@ -238,7 +238,7 @@ Make sure you have downloaded GemFire 10.x or later and the GemFire Vector DB ex
 
    For example:
     ```
-   vmware-gemfire-10.2.12/extensions/vmware-gemfire-vectordb-1.2.3.gfm
+   vmware-gemfire-10.2.12/extensions/vmware-gemfire-vectordb-1.2.4.gfm
    ```
 3. Open a terminal, navigate to the `bin` folder in the GemFire directory, and start GFSH:
 
@@ -273,7 +273,7 @@ Make sure you have downloaded GemFire 10.x or later and the GemFire Vector DB ex
     ----------------------------------------
     GemFire-Vector-DB-Source-Repository: HEAD
     GemFire-Vector-DB-Source-Date: 2025-04-10 09:22:32 -0700
-    GemFire-Vector-DB-Version: 1.2.3
+    GemFire-Vector-DB-Version: 1.2.4
     GemFire-Vector-DB-Source-Revision: 9ad01268475449c40fd58491b373b30ce3c91522
     ```
 
