@@ -7,7 +7,7 @@ A CLIP model (`clip-ViT-B-32`) maps text and images into the same vector space. 
 ## Requirements
 
 - [Tanzu GemFire 10.3+](https://support.broadcom.com/group/ecx/productfiles?subFamily=VMware%20Tanzu%20GemFire&displayGroup=VMware%20Tanzu%20GemFire&release=10.3.6&os=&servicePk=551199&language=EN). Tested with 10.3.6.
-- [Tanzu GemFire Vector Database 2.0+](https://support.broadcom.com/group/ecx/productfiles?subFamily=VMware%20Tanzu%20GemFire%20Vector%20Database&displayGroup=VMware%20Tanzu%20GemFire%20Vector%20Database&release=2.0.2&os=&servicePk=547682&language=EN). Tested with 2.0.2. Vector Database 2.0 requires GemFire 10.3+. For GemFire 10.0 to 10.2, use Vector Database 1.2.x.
+- [Tanzu GemFire Vector Database 2.0+](https://support.broadcom.com/group/ecx/productfiles?subFamily=VMware%20Tanzu%20GemFire%20Vector%20Database&displayGroup=VMware%20Tanzu%20GemFire%20Vector%20Database&release=2.0.2&os=&servicePk=551204&language=EN). Tested with 2.0.2. Vector Database 2.0 requires GemFire 10.3+. For GemFire 10.0 to 10.2, use Vector Database 1.2.x.
 - JDK 17+
 - Python 3.9+
 - Node 20.19+ (or 22.12+) and npm

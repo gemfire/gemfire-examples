@@ -2,6 +2,8 @@
 
 A Spring Boot–based Model Context Protocol (MCP) server that uses VMware GemFire and Spring AI to enable fast, vector-based search over financial documents.
 
+For the Tanzu GemFire MCP Server product, see the [Tanzu GemFire MCP Server documentation](https://techdocs.broadcom.com/us/en/vmware-tanzu/data-solutions/tanzu-gemfire-mcp/1-0/gf-mcp-server/overview.html).
+
 ## Overview
 
 This project demonstrates how an MCP client (like Claude Desktop) can interact with a GemFire-backed server to perform semantic search over documents. Financial files are chunked, embedded into vector representations, and stored in GemFire to support fast, intelligent querying using a Retrieval-Augmented Generation (RAG) workflow.
@@ -238,7 +240,7 @@ Make sure you have downloaded GemFire 10.x or later and the GemFire Vector DB ex
 
    For example:
     ```
-   vmware-gemfire-10.3.0/extensions/vmware-gemfire-vectordb-2.0.1.gfm
+   vmware-gemfire-10.3.0/extensions/vmware-gemfire-vectordb-2.0.2.gfm
    ```
 3. Open a terminal, navigate to the `bin` folder in the GemFire directory, and start GFSH:
 
@@ -273,7 +275,7 @@ Make sure you have downloaded GemFire 10.x or later and the GemFire Vector DB ex
     ----------------------------------------
     GemFire-Vector-DB-Source-Repository: develop
     GemFire-Vector-DB-Source-Date: 2026-07-15 13:29:10 -0700
-    GemFire-Vector-DB-Version: 2.0.1
+    GemFire-Vector-DB-Version: 2.0.2
     GemFire-Vector-DB-Source-Revision: 9ad01268475449c40fd58491b373b30ce3c91522
     ```
 
