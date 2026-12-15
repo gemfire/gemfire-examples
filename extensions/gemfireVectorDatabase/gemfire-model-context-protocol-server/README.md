@@ -2,6 +2,8 @@
 
 A Spring Boot–based Model Context Protocol (MCP) server that uses VMware GemFire and Spring AI to enable fast, vector-based search over financial documents.
 
+For the Tanzu GemFire MCP Server product, see the [Tanzu GemFire MCP Server documentation](https://techdocs.broadcom.com/us/en/vmware-tanzu/data-solutions/tanzu-gemfire-mcp/1-0/gf-mcp-server/overview.html).
+
 ## Overview
 
 This project demonstrates how an MCP client (like Claude Desktop) can interact with a GemFire-backed server to perform semantic search over documents. Financial files are chunked, embedded into vector representations, and stored in GemFire to support fast, intelligent querying using a Retrieval-Augmented Generation (RAG) workflow.
