@@ -50,7 +50,7 @@ curl http://localhost:8081/gemfire-vectordb/v1/indexes
 
 ```shell
 cd frontend
-npm ci
+npm install
 npm run build
 
 cd ../backend
@@ -93,7 +93,7 @@ Every external endpoint can be overridden with an environment variable. If your 
 
 npm and pip read their registries from your own user-level configuration (`~/.npmrc`, `pip.conf` or `PIP_INDEX_URL`), so no registry is committed here.
 
-If your npm mirror rebuilds packages, so their checksums differ from npmjs, `npm ci` fails with `EINTEGRITY`. In that case, install with `npm install --no-package-lock`, and don't commit a lockfile generated against the mirror.
+If your npm mirror rebuilds packages, so their checksums differ from npmjs, installing from a lockfile generated against npmjs fails with `EINTEGRITY`. In that case, install with `npm install --no-package-lock`, and don't commit a lockfile generated against the mirror.
 
 ## Choosing a model
 
