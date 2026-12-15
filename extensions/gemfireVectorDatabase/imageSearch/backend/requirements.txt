@@ -1,0 +1,7 @@
+# Python 3.9+
+flask>=3.0
+requests>=2.31
+sentence-transformers>=3.0
+torch>=2.2
+pillow>=10.0
+tqdm>=4.66
