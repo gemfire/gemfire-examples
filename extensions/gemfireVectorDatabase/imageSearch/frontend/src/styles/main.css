@@ -105,3 +105,24 @@ h2 {
 .search-query {
     margin-bottom: 16px; /* Adjust the margin as needed */
 }
+.status {
+    margin: 0 0 20px 0;
+    padding: 10px 14px;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+.status--info {
+    background-color: #E0F2FE;
+    color: #075985;
+}
+
+.status--success {
+    background-color: #DCFCE7;
+    color: #166534;
+}
+
+.status--error {
+    background-color: #FEE2E2;
+    color: #991B1B;
+}

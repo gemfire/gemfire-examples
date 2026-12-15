@@ -10,7 +10,7 @@ A CLIP model (`clip-ViT-B-32`) maps text and images into the same vector space. 
 - [Tanzu GemFire Vector Database 2.0+](https://support.broadcom.com/group/ecx/productfiles?subFamily=VMware%20Tanzu%20GemFire%20Vector%20Database&displayGroup=VMware%20Tanzu%20GemFire%20Vector%20Database&release=2.0.2&os=&servicePk=547682&language=EN). Tested with 2.0.2. Vector Database 2.0 requires GemFire 10.3+. For GemFire 10.0 to 10.2, use Vector Database 1.2.x.
 - JDK 17+
 - Python 3.9+
-- Node 18+ and npm
+- Node 20.19+ (or 22.12+) and npm
 
 ## Start GemFire
 
@@ -61,6 +61,8 @@ python app.py
 ```
 
 Open http://localhost:5000.
+
+The frontend is a small React app built with [Vite](https://vite.dev). Flask serves the production build from `frontend/build`. To work on the UI with hot reload, keep Flask running and run `npm run dev` in `frontend`. The Vite dev server proxies API and image requests to Flask; set `IMAGE_SEARCH_BACKEND_URL` if Flask isn't on `http://localhost:5000`.
 
 ## Use the app
 
