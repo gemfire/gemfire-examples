@@ -11,3 +11,8 @@ backend/static/
 *.iml
 *.ipr
 
+
+### Python / Node ###
+.venv/
+__pycache__/
+node_modules/

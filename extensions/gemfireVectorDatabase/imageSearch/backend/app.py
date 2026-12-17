@@ -1,3 +1,4 @@
+import os
 from datetime import datetime
 from flask import Flask, send_from_directory, request, jsonify, url_for
 import embeddings_processor
@@ -6,7 +7,8 @@ import requests
 app = Flask(__name__, static_url_path='', static_folder="../frontend/build")
 app.config['IMAGES_FOLDER'] = 'static/images'
 app.add_url_rule('/images/<path:filename>', endpoint='serve_images')
-base_url = "http://localhost:8081/gemfire-vectordb/v1"
+base_url = os.getenv('GEMFIRE_VECTORDB_URL', 'http://localhost:8081/gemfire-vectordb/v1').rstrip('/')
+MIN_SCORE = float(os.getenv('IMAGE_SEARCH_MIN_SCORE', '0.60'))
 
 
 @app.route('/')
@@ -50,11 +52,11 @@ def load_embeddings():
         end_timestamp_string = end_time.strftime("%Y-%m-%d %H:%M:%S")
         print("Embeddings Loaded Into GemFire: " + end_timestamp_string)
 
-        if response.status_code == 204:
-            result = response.json()
-            return jsonify(result)
+        if response.ok:
+            return jsonify({"status": "success",
+                            "message": f"Loaded {len(embeddings_to_load)} embeddings into GemFire"})
         else:
-            return jsonify({"error": f"Error: {response.status_code}"}), response.status_code
+            return jsonify({"error": f"Error: {response.status_code} - {response.text}"}), response.status_code
 
     except Exception as e:
         return jsonify({"error": str(e)})
@@ -83,7 +85,7 @@ def search_images():
 
         for image in matching_images:
             score = image.get('score')
-            if score > 0.60:
+            if score > MIN_SCORE:
                 filename = image.get('key')
                 images_to_return.append(url_for('serve_images', filename=filename))
 
@@ -112,4 +114,4 @@ def delete_index():
 
 
 if __name__ == '__main__':
-    app.run(debug=True)
+    app.run(debug=True, port=int(os.getenv('IMAGE_SEARCH_PORT', '5000')))
